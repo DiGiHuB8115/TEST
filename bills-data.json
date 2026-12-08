@@ -1,0 +1,61 @@
+{
+  "appName": "DiGi_HuB",
+  "version": "12.1",
+  "driveBackupFolderId": "1CRa0qaDPuv4R3TPMXrW4s9bHy_wGOqTk",
+  "retentionDays": 30,
+  "bills": [],
+  "serviceList": [
+    {
+      "name": "KSEB",
+      "iconKey": "bolt",
+      "colorKey": "amber"
+    },
+    {
+      "name": "WATER AUTHORITY",
+      "iconKey": "water",
+      "colorKey": "sky"
+    },
+    {
+      "name": "MOBILE / DTH",
+      "iconKey": "mobile",
+      "colorKey": "purple"
+    },
+    {
+      "name": "GAS BOOKING",
+      "iconKey": "gas",
+      "colorKey": "red"
+    },
+    {
+      "name": "FASTAG",
+      "iconKey": "car",
+      "colorKey": "emerald"
+    },
+    {
+      "name": "INTERNET / WIFI",
+      "iconKey": "wifi",
+      "colorKey": "indigo"
+    },
+    {
+      "name": "OTHER UTILITY",
+      "iconKey": "star",
+      "colorKey": "pink"
+    }
+  ],
+  "paymentSources": {
+    "CREDIT CARD": [
+      "HDFC CREDIT CARD",
+      "SBI CREDIT CARD",
+      "ICICI CREDIT CARD"
+    ],
+    "WALLET": [
+      "SHOP WALLET",
+      "POCKET WALLET",
+      "PAYTM / PHONEPE WALLET"
+    ],
+    "BANK": [
+      "FEDERAL BANK",
+      "SBI BANK",
+      "CANARA BANK"
+    ]
+  }
+}

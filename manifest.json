@@ -1,0 +1,22 @@
+{
+  "name": "DiGi HuB — AI Bill Payment & Google Sheet Automation",
+  "short_name": "DiGi HuB",
+  "version": "12.1",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/hFvg9KYy/Di-Gi-PAY.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.ibb.co/hFvg9KYy/Di-Gi-PAY.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
